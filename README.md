@@ -1,8 +1,8 @@
 # Hi there, I'm Soham Goswami 👋
-**Independent Developer | AI & Full-Stack Builder | Hackathon Innovator**  
+**Independent Developer | Full-Stack Builder | Hackathon Innovator**  
 📍 Kolkata, India | ✉️ [soham.goswami21@gmail.com](mailto:soham.goswami21@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/soham-goswami-368032393)
 
-I build practical AI solutions, full-stack web applications, and automated compliance tools. Currently focused on integrating LLM workflows, AI agents, and cloud-native architectures into real-world products.
+I build practical solutions, full-stack web applications, and automated compliance tools. Currently focused on integrating LLM workflows, AI agents, and cloud-native architectures into real-world products.
 
 ---
 
